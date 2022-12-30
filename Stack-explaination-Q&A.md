@@ -31,21 +31,21 @@
 
 # Answers
 
-### 1. [__Why I made this project and which problem solved by this project?__]()
+### 1. __Why I made this project and which problem solved by this project?__
 hello
-### 2. [__Why I choose `React.js` for building User Interfaces?__]()
+### 2. __Why I choose `React.js` for building User Interfaces?__
 mello
-### 3. [__Is it better `MongoDB` as in this project?__]()
+### 3. __Is it better `MongoDB` as in this project?__
 gell
-### 4. [__In this project have any options over `Node.js?`__]()
+### 4. __In this project have any options over `Node.js?`__
 jello
-### 5. [__Why I choose `Tailwind CSS` over SASS or other CSS frameworks?__]()
+### 5. __Why I choose `Tailwind CSS` over SASS or other CSS frameworks?__
 kello
-### 6. [__How many `utilities` are copy from others?__]()
+### 6. __How many `utilities` are copy from others?__
 dello
-### 7. [__The feelings after build this.__]()
+### 7. __The feelings after build this.__
 hoise ar na
-### 8. [__What I learned from this project building journy__]()
+### 8. __What I learned from this project building journy__
 To the end of the project but not the end. The project needs update and continuously developed more features. As a beginner, I never thought of it like that. It's not ready for use in real life.  Performance optimization, harder security, and legality are important for any application. I made this application for learning purposes.
 
 How to integrate medium size codebase, the importance of project architecture design before writing code, the importance of choosing the right technologies for a particular application, and many small things learned by building this application.
