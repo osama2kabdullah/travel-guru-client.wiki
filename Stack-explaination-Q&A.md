@@ -44,4 +44,8 @@ The most important things that I realize after building this project is *Never e
 ### 8. __What I learned from this project building journy__
 To the end of the project but not the end. The project needs update and continuously developed more features. As a beginner, I never thought of it like that. It's not ready for use in real life.  Performance optimization, harder security, and legality are important for any application. I made this application for learning purposes.
 
-How to integrate medium size codebase, the importance of project architecture design before writing code, the importance of choosing the right technologies for a particular application, and many small things learned by building this application.
+1. How to integrate medium size codebase
+2. The importance of project architecture design before writing code
+3. The importance of choosing the right technologies for a particular application.
+
+*and many small things learned by building this application*.
