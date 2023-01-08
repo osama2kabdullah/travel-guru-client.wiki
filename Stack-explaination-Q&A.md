@@ -17,19 +17,7 @@
 5. dotenv - use environment variable
 6. cors - avoid cors policy
 
-# Qoustion
-
-## 1. [Why I made this project and which problem solved by this project?]()
-## 2. [Why I choose `React.js` for building User Interfaces?]()
-## 3. [Is it better `MongoDB` as in this project?]()
-## 4. [In this project have any options over `Node.js?`]()
-## 5. [Why I choose `Tailwind CSS` over SASS or other CSS frameworks?]()
-## 6. [How many `utilities` are copy from others?]()
-## 7. [The feelings after build this.]()
-## 8. [What I learned from this project building journy]()
-<br>
-
-# Answers
+# Q&A
 
 ### 1. __Why I made this project and which problem solved by this project?__
 Basically I finished a web development course. I has build some project before this project but that was assignment. After finishing the course I decide I want to implement my knowldge that I gtahered from the corse. Thats why I build this app.

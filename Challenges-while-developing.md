@@ -1,9 +1,5 @@
 *More than 2 StackOverflow questions and more times questions to others people.*
 
-## 1. [__Implementing Map and read old code__]()
-## 2. [__Database design and 2/3 days frustration__]()
-## 3. [__Thinking UX for User/Admin__]()
----
 ### 1. __Implementing Map and read old code__
 When I implement a map I cannot properly understand which map I use for this application. But Google map is not free. So I tried to use Maptiler or another free map service but their implementation was tricky for me. I spend two or more days probably spend time for that. For that, I read another developer's code but most of the code was written 3 or 5 years ago compared to 2022. They use older version packages and class components. 
 
